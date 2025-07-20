@@ -25,7 +25,7 @@ const Hero = () => {
       <div className="absolute top-10 flex justify-between sm:w-[90%] lg:max-w-[1440px]">
         <div>
           <Link
-            href="https://drive.google.com/file/d/170VcO2-3xXeTbJFM8-AM9W56jrA4kYaw/view?usp=sharing"
+            href="https://drive.google.com/file/d/1IcSytaZTvMFIKKSId8AMrZEGge-j1rjH/view?usp=sharing"
             target="_blank"
             aria-label="RESUME"
           >
