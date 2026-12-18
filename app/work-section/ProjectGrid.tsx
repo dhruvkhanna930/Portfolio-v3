@@ -38,7 +38,7 @@ const ProjectGrid = () => {
           style={`flex max-w-[500px] flex-col items-start text-left pr-5 ${monaSans.className} font-extrabold uppercase leading-[0.9em] text-[#e4ded7] sm:max-w-full sm:flex-row sm:items-center sm:justify-center sm:text-center lg:text-center text-[clamp(70px,14vw,155.04px)]`}
         />
         <AnimatedBody
-          text="My Journey of Growth Innovation and Continuous Learning"
+          text="Portfolio analytics, RAG security research, and collaborative software."
           className="w-[90%] text-center text-[14px] font-semibold uppercase sm:w-[500px] md:w-[550px] md:text-[16px]"
         />
       </div>
@@ -54,7 +54,11 @@ const ProjectGrid = () => {
               github={project.github}
               demo={project.demo}
               image={project.image}
+              imageWidth={project.imageWidth}
+              imageHeight={project.imageHeight}
+              gallery={project.gallery}
               available={project.available}
+              status={project.status}
             />
           ))}
         </div>

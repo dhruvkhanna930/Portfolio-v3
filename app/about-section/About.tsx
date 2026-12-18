@@ -13,7 +13,7 @@ const About = () => {
       <div className="mx-auto flex w-[90%] flex-col items-center justify-center lg:max-w-[1212.8px]">
         <AnimatedTitle
           text={
-            "I CODE IDEAS INTO REALITY, WEBSITES POWERFUL AND DATA INSIGHTFUL."
+            "I BUILD SYSTEMS THAT TURN COMPLEX PROBLEMS INTO USEFUL SOFTWARE."
           }
           className={
             "mb-10 text-left text-[40px] font-bold leading-[0.9em] tracking-tighter text-[#e4ded7] sm:text-[45px] md:mb-16 md:text-[60px] lg:text-[80px]"
@@ -26,28 +26,22 @@ const About = () => {
           <div className="mb-10 flex w-[100%] flex-col gap-4 text-[18px] font-medium  leading-relaxed tracking-wide text-[#e4ded7] md:mb-16 md:gap-6 md:text-[20px] md:leading-relaxed lg:mb-16  lg:max-w-[90%] lg:text-[24px] ">
             <AnimatedBody
               text={
-                "I am a Computer Science undergrad at IIIT Gwalior, passionate about software development, data analytics, and automation. With a strong foundation in Python and backend systems."
+                "I’m a Technology Analyst at Morgan Stanley and studied Computer Science at ABV-IIITM (IIIT Gwalior). I’m interested in backend engineering, data systems, and applied AI."
               }
             />
             <AnimatedBody
               text={
-                "Whether I'm designing a sleek user interface or coding a complex application, I’m always striving to create something unique and innovative. I love experimenting with new technologies and staying up-to-date with the latest trends in the tech world."
-              }
-              className={"hidden"}
-            />
-            <AnimatedBody
-              text={
-                "Beyond my work as a software developer, I have tutored 500+ students in my active tech community, CodeDesk, empowering early developers through mentorship and hands-on learning. I had also been a member of IAENG and the Internet Society."
+                "My Morgan Stanley roles have included Technology Summer Analyst Intern in 2025, Technology Spring Intern in 2026, and my current Technology Analyst role. During the 2025 internship, I worked on risk-workflow automation, PII-compliant data pipelines, and batch processing."
               }
             />
             <AnimatedBody
               text={
-                "When I'm not coding, you can find me hanging out with friends or exploring new music, enjoying smooth RnB melodies and catchy pop tunes."
+                "Outside work, I’m building Investrix, an investment analytics platform, and RAFTA, a research framework for studying security weaknesses and defenses in RAG systems."
               }
             />
             <AnimatedBody
               text={
-                "I'm currently working on some exciting projects that I can't wait to share with you. But I’m always open to new opportunities and collaborations."
+                "Before Morgan Stanley, I worked with Finexos and New Stance on web products, Python automation, APIs, and analytics. I’ve also mentored 500+ students through CodeDesk and was a HackHub finalist."
               }
             />
           </div>
@@ -66,7 +60,7 @@ const About = () => {
               />
               <AnimatedBody
                 text={
-                  "Python, C/C++, Swift, Java, React, Next.js, TypeScript, GSAP, HTML5, Django, FastAPI, DRF, Pyttsx3"
+                  "Python, Django, Flask, FastAPI, React, TypeScript, Java, C/C++, SQL"
                 }
               />
             </div>
@@ -81,7 +75,7 @@ const About = () => {
               />
               <AnimatedBody
                 text={
-                  "PostgreSQL, Redis, SQL, Realm, Selenium, Docker, Nginix, Kafka, BS4, Scrapy, Requests, Insomnia, Postman, GitLab."
+                  "PostgreSQL, SQLAlchemy, Redis, Docker, NGINX, Selenium, Kafka, FAISS, Git, Postman"
                 }
               />
             </div>
