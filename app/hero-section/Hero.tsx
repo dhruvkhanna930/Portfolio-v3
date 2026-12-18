@@ -106,7 +106,7 @@ const Hero = () => {
               src={profile}
               priority
               alt="Dhruv's headshot"
-              data-blobity-tooltip="Giga Chad"
+              data-blobity-tooltip="Dhruv Khanna"
               data-blobity-invert="false"
               className=" w-[150px] rounded-[16px] grayscale hover:grayscale-0 md:w-[200px] md:rounded-[32px] lg:w-[245px]"
             />
@@ -124,17 +124,7 @@ const Hero = () => {
           variants={bodyAnimation}
         >
           <p className="z-50 text-center text-[16px] font-medium text-[#e4ded7] md:text-[20px] lg:text-left">
-          Python Developer and Digital Innovator, <br />
-          {/* building{" "} */}
-            {/* <Link
-              href="https://www.korahq.com/"
-              target="_blank"
-              className="underline underline-offset-2 hover:no-underline"
-              aria-label="Finexos Website"
-            >
-              Finexos,
-            </Link>{" "} */}
-            {/* currently available for work. */}
+            Technology Analyst at Morgan Stanley, focused on backend systems and applied AI.
           </p>
         </motion.div>
 
@@ -143,7 +133,7 @@ const Hero = () => {
           variants={bodyAnimation}
         >
           <p className="text-right text-[16px] font-semibold text-[#e4ded7] md:text-[20px]">
-            Focused in digital spaces, working from India.
+            Based in India, building technology for practical problems.
           </p>
         </motion.div>
       </div>

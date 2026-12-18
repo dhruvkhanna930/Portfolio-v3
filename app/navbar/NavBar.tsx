@@ -18,11 +18,11 @@ const NavBar = () => {
   };
 
   return (
-    <nav className="fixed bottom-10 left-0 right-0 z-50 my-0  mx-auto  flex w-[306px] items-center justify-center gap-1 rounded-lg bg-[#07070a]/90 px-1 py-1 text-[#e4ded7] backdrop-blur-md sm:w-[383.3px] md:p-2 lg:w-[391.3px]">
+    <nav className="fixed bottom-10 left-0 right-0 z-50 my-0 mx-auto flex w-max max-w-[calc(100vw-24px)] items-center justify-center gap-0 rounded-lg bg-[#07070a]/90 px-1 py-1 text-[#e4ded7] backdrop-blur-md md:p-2">
       <Link
         href="https://drive.google.com/file/d/1IcSytaZTvMFIKKSId8AMrZEGge-j1rjH/view?usp=sharing"
         target="_blank"
-        className="flex"
+        className="flex px-1.5 sm:px-3 md:px-4"
         aria-label="Open my resume"
         data-blobity-tooltip="View Resume"
         data-blobity-magnetic="false"
@@ -39,7 +39,7 @@ const NavBar = () => {
         onClick={handleScroll}
         aria-label="Scroll to Home Section"
       >
-        <h4 className="rounded py-2 px-2 sm:px-4 text-[12px] sm:text-[14px] md:py-1 md:px-4">
+        <h4 className="rounded py-2 px-1.5 text-[11px] sm:px-3 sm:text-[14px] md:py-1 md:px-4">
           Home
         </h4>
       </Link>
@@ -49,8 +49,19 @@ const NavBar = () => {
         onClick={handleScroll}
         aria-label="Scroll to About Section"
       >
-        <h4 className="rounded py-2 px-2 sm:px-4 text-[12px] sm:text-[14px] md:py-1 md:px-4">
+        <h4 className="rounded py-2 px-1.5 text-[11px] sm:px-3 sm:text-[14px] md:py-1 md:px-4">
           About
+        </h4>
+      </Link>
+
+      <Link
+        href="#experience"
+        data-blobity-magnetic="false"
+        onClick={handleScroll}
+        aria-label="Scroll to Experience Section"
+      >
+        <h4 className="rounded py-2 px-1.5 text-[11px] sm:px-3 sm:text-[14px] md:py-1 md:px-4">
+          Experience
         </h4>
       </Link>
 
@@ -58,10 +69,10 @@ const NavBar = () => {
         href="#work"
         data-blobity-magnetic="false"
         onClick={handleScroll}
-        aria-label="Scroll to Work Section"
+        aria-label="Scroll to Projects Section"
       >
-        <h4 className="rounded py-2 px-2 sm:px-4 text-[12px] sm:text-[14px] md:py-1 md:px-4">
-          Work
+        <h4 className="rounded py-2 px-1.5 text-[11px] sm:px-3 sm:text-[14px] md:py-1 md:px-4">
+          Projects
         </h4>
       </Link>
 
@@ -71,7 +82,7 @@ const NavBar = () => {
         onClick={handleScroll}
         aria-label="Scroll to Contact Section"
       >
-        <h4 className="rounded py-2 px-2 sm:px-4 text-[12px] sm:text-[14px] md:py-1 md:px-4">
+        <h4 className="rounded py-2 px-1.5 text-[11px] sm:px-3 sm:text-[14px] md:py-1 md:px-4">
           Contact
         </h4>
       </Link>
