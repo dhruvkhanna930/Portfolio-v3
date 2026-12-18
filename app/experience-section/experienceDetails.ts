@@ -11,19 +11,29 @@ export type ExperienceProps = {
 export const experienceDetails: ExperienceProps[] = [
   {
     company: "Morgan Stanley",
-    role: "Technology Analyst (SDE 1)",
-    dates: "July 2026 — Present",
-    summary: "Continuing at Morgan Stanley as a Technology Analyst.",
-    highlights: [],
+    role: "Technology Analyst",
+    dates: "August 2026 — Present",
+    summary:
+      "Building multi-agent AI systems for Margin workflows and business-facing financial explanations.",
+    highlights: [
+      "Architected a DeepAgents orchestration layer that routes margin queries to specialised agents.",
+      "Delivered Claude Enterprise skills with retrieved business context for grounded, explainable answers.",
+      "Built LLM-as-judge regression suites and end-to-end tracing; cut tokens per call by 31.7%.",
+    ],
     accent: "#8db8ff",
     current: true,
   },
   {
     company: "Morgan Stanley",
-    role: "Technology Spring Analyst Intern",
+    role: "Technology Spring Analyst",
     dates: "January 2026 — July 2026",
-    summary: "Joined Morgan Stanley for the January-to-July 2026 Spring internship.",
-    highlights: [],
+    summary:
+      "Developed a stateful LangGraph pipeline for auditable, low-latency Margin analysis.",
+    highlights: [
+      "Replaced a linear chain with conditional multi-step reasoning, delivering account analysis in under 20 seconds.",
+      "Added an interrupt-and-resume review flow for front-office edits with full audit trails.",
+      "Combined model routing, scheduled caching, and evaluation; improved accuracy 30%+ and reduced regressions 40%.",
+    ],
     accent: "#8db8ff",
   },
   {
@@ -31,11 +41,11 @@ export const experienceDetails: ExperienceProps[] = [
     role: "Technology Summer Analyst Intern",
     dates: "May 2025 — July 2025",
     summary:
-      "Worked on automation for financial risk workflows and the data systems behind them.",
+      "Automated Risk Margin commentary across large financial datasets with a compliant AI agent.",
     highlights: [
-      "Built a GPT-4o agent with 9+ tools to automate risk-margin commentary.",
-      "Developed PII-compliant data pipelines and influence-graph models.",
-      "Optimized batch processing across large financial datasets.",
+      "Built a FastAPI and LangChain agent with 8+ tools, scaling to 1M+ records per session.",
+      "Implemented Kerberos-authenticated Sybase access and PII-masking controls for sensitive data.",
+      "Created batch and global aggregation for daily key-driver summaries, reducing LLM work at scale.",
     ],
     accent: "#8db8ff",
   },
